@@ -8,7 +8,7 @@ cryticparser.init(parser)
 
 To compile a project:
 ```python
-from crytic_compile import CryticCompile
+from crytic_compile import CryticCompile, InvalidInput
 ...
     args = parser.parse_args()
     try:
