@@ -8,6 +8,8 @@ cryticparser.init(parser)
 
 To compile a project:
 ```python
+from crytic_compile import CryticCompile
+...
     args = parser.parse_args()
     try:
         cryticCompile = CryticCompile(**vars(args))
