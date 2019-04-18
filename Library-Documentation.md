@@ -8,7 +8,7 @@ cryticparser.init(parser)
 
 To compile a project:
 ```python
-from crytic_compile import CryticCompile, InvalidInput
+from crytic_compile import CryticCompile, InvalidCompilation
 ...
     args = parser.parse_args()
     try:
@@ -18,6 +18,6 @@ from crytic_compile import CryticCompile, InvalidInput
             print(f'ABI: {cryticCompile.abi(contract)}')
             print(f'Init bytecode: {cryticCompile.init_bytecode(contract)}')
             print(f'Runtime bytecode: {cryticCompile.runtime_bytecode(contract)}')
-    except InvalidInput as e:
+    except InvalidCompilation as e:
         logger.error(e)
 ```
