@@ -2,7 +2,15 @@
 - [Solc options](#solc-options)
 - [Truffle options](#truffle-options)
 - [Embark options](#embark-options)
+- [Dapp options](#dapp-options)
+- [Etherlime options](#etherlime-options)
+- [Etherscan options](#etherscan-options)
 - [Default values](#default-values)
+
+`crytic-compile` has specific options for each supported framework. Each option can be:
+* set through the command line `--flag` (cli usage)
+* set through the additional arguments given to `CryticCompile` (lib usage).
+
 
 ### General compilation options
 - `--compile-force-framework`: Force the compile to a given framework (truffle, embark, dapp, etherlime, etherscan) (`compile_force_framework`)
@@ -26,6 +34,24 @@
 - `--embark-overwrite-config`: Install @trailofbits/embark-contract-export and add it to embark.json (`embark_overwrite_config`)
 
 Embark needs the [`embark-contract-export`](https://github.com/crytic/embark-contract-info) plugin. You can install it manually, and add it to `embark.json`, or use `--embark-overwrite-config` to do it automatically.
+
+
+### Dapp options
+- `--dapp-ignore-compile`: Do not run dapp build (`dapp_ignore_compile`) 
+
+### Etherlime options
+- `--etherlime-ignore-compile`: Do not run etherlime compile (`etherlime_ignore_compile`) 
+- `--etherlime-compile-arguments`: Add arbitrary arguments to etherlime compile (note: [dir] is the the directory provided to crytic-compile)' (`etherlime_compile_arguments`)
+
+### Etherscan options
+Addresses can be provided on the form:
+* `0x...` (mainet)
+* `network:0x...`, where `network` can be `mainet`, `ropsten`, `kovan`, `rinkeby`, `goerli`, `tobalaba`
+
+If the source code is not published on etherscan, `crytic-compile` will raise `InvalidCompilation`.
+
+We recommend using [`solc-select`](https://github.com/crytic/solc-select) to allow `crytic-compile` switching automatically to the correct solc version.
+
 
 ### Default values
 
