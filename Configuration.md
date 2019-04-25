@@ -41,7 +41,7 @@ Embark needs the [`embark-contract-export`](https://github.com/crytic/embark-con
 
 ### Etherlime options
 - `--etherlime-ignore-compile`: Do not run etherlime compile (`etherlime_ignore_compile`) 
-- `--etherlime-compile-arguments`: Add arbitrary arguments to etherlime compile (note: [dir] is the the directory provided to crytic-compile)' (`etherlime_compile_arguments`)
+- `--etherlime-compile-arguments`: Add arbitrary arguments to etherlime compile (note: [dir] is the directory provided to crytic-compile)' (`etherlime_compile_arguments`)
 
 ### Etherscan options
 Addresses can be provided on the form:
