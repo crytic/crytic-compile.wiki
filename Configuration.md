@@ -11,6 +11,7 @@
 * set through the command line `--flag` (cli usage)
 * set through the additional arguments given to `CryticCompile` (lib usage).
 
+To view the supported platforms, run `crytic-compile --supported-platforms`. 
 
 ### General compilation options
 - `--compile-force-framework`: Force the compile to a given framework (truffle, embark, dapp, etherlime, etherscan) (`compile_force_framework`)
@@ -45,7 +46,7 @@ Embark needs the [`embark-contract-export`](https://github.com/crytic/embark-con
 
 ### Etherscan options
 Addresses can be provided on the form:
-* `0x...` (mainet)
+* `0x...` (mainnet)
 * `network:0x...`, where `network` can be `mainnet`, `ropsten`, `kovan`, `rinkeby`, `goerli`, `tobalaba`, `arbi`, `testnet.arbi`, `poly`, `avax`, `testnet.avax`, `ftm`, `bsc`, `testnet.bsc`
 
 If the source code is not published on etherscan, `crytic-compile` will raise `InvalidCompilation`.
