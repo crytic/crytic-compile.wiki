@@ -14,7 +14,7 @@
 To view the supported platforms, run `crytic-compile --supported-platforms`. 
 
 ### General compilation options
-- `--compile-force-framework`: Force the compile to a given framework (truffle, embark, dapp, etherlime, etherscan) (`compile_force_framework`)
+- `--compile-force-framework`: Force the compile to a given framework (solc, truffle, embark, dapp, etherlime, etherscan, vyper, waffle, brownie, solc-json, builder, hardhat, foundry, standard, archive) (`compile_force_framework`)
 - `--compile-remove-metadata`: Remove the metadata from the bytecodes (`compile_remove_metadata`)
 - `--compile-custom-build`: Replace platform specific build command (`compile_custom_build`)
 
